@@ -995,7 +995,7 @@ const definitions: Definition[] = [
     graphql: {
       kind: "query",
       name: "Transcripts",
-      variables: "($title: String, $date: Float, $keyword: String, $scope: TranscriptsQueryScope, $fromDate: DateTime, $toDate: DateTime, $limit: Int, $skip: Int, $hostEmail: String, $userId: String, $mine: Boolean, $organizers: [String], $participants: [String], $channelId: String)",
+      variables: "($title: String, $date: Float, $keyword: String, $scope: String, $fromDate: DateTime, $toDate: DateTime, $limit: Int, $skip: Int, $hostEmail: String, $userId: String, $mine: Boolean, $organizers: [String!], $participants: [String!], $channelId: String)",
       field: "transcripts",
       arguments: "title: $title, date: $date, keyword: $keyword, scope: $scope, fromDate: $fromDate, toDate: $toDate, limit: $limit, skip: $skip, host_email: $hostEmail, user_id: $userId, mine: $mine, organizers: $organizers, participants: $participants, channel_id: $channelId",
       selection: transcriptListFields,
